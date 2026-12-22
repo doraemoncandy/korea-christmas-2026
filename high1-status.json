@@ -1,0 +1,28 @@
+{
+  "checked": "2026-12-23 08:36",
+  "day": [
+    "Zeus 3-1",
+    "Athena 3",
+    "Athena 2",
+    "Apollo 6"
+  ],
+  "night": [
+    "Zeus 3-1",
+    "Athena 3",
+    "Athena 2"
+  ],
+  "liftDay": [
+    "Jupiter",
+    "Apollo",
+    "Athena",
+    "Valley",
+    "Mountain",
+    "Palace"
+  ],
+  "liftNight": [
+    "Jupiter",
+    "Athena",
+    "Valley",
+    "Mountain"
+  ]
+}
